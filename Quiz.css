@@ -1,0 +1,94 @@
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(120deg, #4facfe, #00f2fe);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .app {
+      background: #fff;
+      width: 90%;
+      max-width: 450px;
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    }
+
+    .app h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .quiz {
+      display: none;
+    }
+
+    .question {
+      font-size: 18px;
+      margin-bottom: 15px;
+      color: #222;
+    }
+
+    .answers button {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      background: #f9f9f9;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .answers button:hover {
+      background: #4facfe;
+      color: #fff;
+    }
+
+    .answers button.correct {
+      background: #4caf50;
+      color: #fff;
+    }
+
+    .answers button.wrong {
+      background: #f44336;
+      color: #fff;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 12px;
+      background: #4facfe;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+
+    .btn:hover {
+      background: #00c6ff;
+    }
+
+    .start-screen, .result-screen {
+      text-align: center;
+    }
+
+    .result-screen h2 {
+      margin-bottom: 10px;
+    }
+
+    .result-screen p {
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
